@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "GradientFlows-DualPhase: MATLAB code for dual-phase gradient-flow solvers"
+authors:
+  - family-names: Chu
+    given-names: Moody T.
+preferred-citation:
+  type: article
+  title: "A Dual-Phase Framework for Gradient Flows: Contractive Tracking and Accelerated Convergence"
+  authors:
+    - family-names: Chu
+      given-names: Moody T.
+  journal: "BIT Numerical Mathematics"
+  notes: "Under revision; update volume, year and DOI after publication."
